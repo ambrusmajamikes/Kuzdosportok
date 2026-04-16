@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black; /* fekete háttér */
+    color: white;           /* alap szöveg */
+    text-align: center;
+}
+
+/* Fejléc */
+h1 {
+    background-color: #111;  /* sötét fekete */
+    color: red;              /* piros cím */
+    padding: 20px;
+    border-radius: 10px;
+    text-shadow: 2px 2px 5px darkred; /* árnyék kiemeléshez */
+}
+
+/* Lista / menü */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #222; /* kártyás doboz */
+    margin: 15px auto;
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(255,0,0,0.5); /* piros árnyék */
+    transition: transform 0.3s, box-shadow 0.3s; /* hover animáció */
+}
+
+/* Hover effekt */
+li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255, 0, 0, 0.7); /* erősebb piros árnyék */
+}
+
+/* Linkek */
+a {
+    text-decoration: none;
+    color: red; /* piros link */
+    font-weight: bold;
+    font-size: 18px;
+}
+
+a:hover {
+    color: darkred; /* hover hatás */
+}
+
+/* Cikkek, kártyák */
+article {
+    background-color: #111; /* sötét kártya */
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255, 0, 0, 0.7); /* erősebb árnyék */
+}
+
+/* Képek */
+img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
